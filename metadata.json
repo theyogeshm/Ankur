@@ -1,0 +1,6 @@
+{
+  "name": "Ankur Growth System",
+  "description": "An intuitive growth monitoring and developmental observation assistant for Anganwadi workers, featuring AI-powered observation summaries, early alerts, and suggested activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
